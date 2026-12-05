@@ -160,6 +160,25 @@ Order-cut rumors circulated in parallel (up to 30% per Taiwan supply-chain chatt
 
 > Sourcing note: ramp delay and order cuts are supply-chain rumors, unconfirmed by the company; the S9GN2 yield figure is a media-transcribed SemiAnalysis estimate, with actual yield undisclosed. The spec table is unchanged.
 
+## December 1, 2026 update: EC2 P7 generally available, first public Rubin cloud price
+
+AWS and NVIDIA made EC2 P7-VeraRubin UltraServer (72 GPUs) and P7-Rubin (8-GPU instance) generally available on December 1 — the former in US East (N. Virginia), the latter in US West (Oregon), both via ML Capacity Blocks and AWS AI Factories.
+
+| Shape | P7-Rubin (8 GPUs) | P7-VeraRubin UltraServer (72 GPUs) |
+|------|-------------------|------------------------------------|
+| FP4 compute (without sparsity) | 270 PFLOPS | 2,520 PFLOPS |
+| HBM4 memory | 2,016 GB (252 GB/GPU) | 20.7 TB (288 GB per 4-GPU slice) |
+| GPU memory bandwidth | 130 TB/s | 1,400 TB/s |
+| EFA v5 networking | 6.4 Tbps | up to 115.2 Tbps |
+| Capacity Block price | $206.67/hour | $2,082.96/hour |
+| Effective per-GPU-hour | $25.83 | $28.93 |
+
+AWS claims 2.3x GPU compute and 2.4x memory bandwidth over P6e-GB300 for the UltraServer; the 8-GPU instance is 2.6x compute and 2x bandwidth over P6-B300. NVIDIA separately cites up to 2.5x inference and 1.9x pretraining performance. Datadog is named as an early customer. AWS plans 2 million additional Blackwell Ultra / Rubin / Rubin Ultra GPUs in 2027–2028 — future capacity, not part of this launch. Note the differing per-GPU HBM figures (252 GB vs 288 GB); size models against the actual shape.
+
+At GTC Washington the same day, NVIDIA also announced Kyber Galaxy with SpaceX (72 Rubin GPUs + 36 Vera CPUs in an orbital system, one-third the terrestrial volume, solar-powered, targeted for orbit in 2027), a multi-year Cerebras partnership splitting inference between GB300 NVL72 for prompt/context and CS-3 for token generation with Dynamo orchestration (extending to Rubin racks in 2027), and Foxconn producing DSX POD containerized AI factories in Houston (7 liquid-cooled Rubin racks per pod, due in early 2027).
+
+> Sourcing note: specs and prices from AWS EC2 P7 product page and Capacity Blocks price list (checked December 5, 2026); performance multiples are vendor claims. Capacity Block prices are next updated in January 2027 and are not long-term commitments. The spec table is unchanged.
+
 ## References
 
 - [NVIDIA Official News](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Kicks-Off-the-Next-Generation-of-AI-With-Rubin--Six-New-Chips-One-Incredible-AI-Supercomputer/default.aspx)

@@ -1,5 +1,50 @@
 [
   {
+    "title": "Rubin 的云账单出来了：28.93 美元一卡小时",
+    "date": "2026-12-05",
+    "slug": "aws-ec2-p7-rubin-rental-price-december",
+    "url": "/blog/aws-ec2-p7-rubin-rental-price-december",
+    "description": "12 月 1 日 AWS 的 EC2 P7-VeraRubin UltraServer 与 P7-Rubin 实例正式可用。72 卡 2520 PFLOPS FP4、20.7TB HBM4、按容量块 2082.96 美元/小时。这是 Rub",
+    "tags": [
+      "nvidia",
+      "rubin",
+      "cloud-pricing",
+      "ai-infrastructure",
+      "GPU",
+      "news"
+    ]
+  },
+  {
+    "title": "300 亿预算转向国产芯片：2027 年的采购单先被政策改写了",
+    "date": "2026-12-05",
+    "slug": "bat-2027-domestic-chip-budget-shift",
+    "url": "/blog/bat-2027-domestic-chip-budget-shift",
+    "description": "路透 12 月 2 日报道，腾讯考虑把原定 2027 年至少 300 亿元英伟达预算的最多一半转向国内供应商，阿里增加平头哥投入，字节加码自研并续买华为、寒武纪。三家的采购单还没定稿，但方向已经由远程访问新规改写。",
+    "tags": [
+      "news",
+      "domestic-chips",
+      "domestic-substitution",
+      "alibaba",
+      "huawei",
+      "ai-infrastructure"
+    ]
+  },
+  {
+    "title": "DeepSeek 把昇腾推理的成本账摊开了：118 元一卡小时，和没开源的那三块",
+    "date": "2026-12-05",
+    "slug": "deepseek-ascend-inference-cost-account-december",
+    "url": "/blog/deepseek-ascend-inference-cost-account-december",
+    "description": "12 月 1 日 DeepSeek 开源 DeepInfer 昇腾生产级推理代码，并放出 V4.1 Flash 线上数据：P50 首字 277ms、单流 138 tokens/s、每卡每小时 118 元。这个数字怎么算、对照谁、缺了哪三块，",
+    "tags": [
+      "deepseek",
+      "ascend",
+      "ascend-950",
+      "inference",
+      "domestic-chips",
+      "ai-infrastructure"
+    ]
+  },
+  {
     "title": "两张超节点集采单，和 950DT 的第一次真实商用",
     "date": "2026-11-25",
     "slug": "carrier-supernode-tenders-950dt-shantou",
@@ -27,49 +72,6 @@
       "strategy",
       "ai-infrastructure",
       "ai-compute"
-    ]
-  },
-  {
-    "title": "Rubin 放量推迟传闻：HBM4 还是 Rosalind",
-    "date": "2026-11-25",
-    "slug": "rubin-ramp-delay-hbm4-vs-rosalind",
-    "url": "/blog/rubin-ramp-delay-hbm4-vs-rosalind",
-    "description": "11 月 16 日台湾供应链传出 Vera Rubin 放量推迟至 2027 年上半年。两个候选瓶颈里，HBM4 产线满负荷按计划运行，Rosalind 交换板的 CCL 材料良率却是 10% 不到与 70-80% 之间的阶跃。英伟达未正式",
-    "tags": [
-      "nvidia",
-      "rubin",
-      "vera",
-      "hbm4",
-      "news",
-      "ai-infrastructure"
-    ]
-  },
-  {
-    "title": "Token 降价 60%，GPU 租金却在涨：这份财报最反直觉的一组数",
-    "date": "2026-11-19",
-    "slug": "nvidia-q3-fy2027-token-price-down-gpu-rent-up",
-    "url": "/blog/nvidia-q3-fy2027-token-price-down-gpu-rent-up",
-    "description": "11 月 17 日英伟达单季营收 1158 亿美元，Rubin 首季近 200 亿；电话会同时说 token 价格跌近 60%、Hopper 重签最高翻倍、B300 涨超 60%。便宜的是调用，紧的是算力。",
-    "tags": [
-      "nvidia",
-      "rubin",
-      "ai-compute",
-      "strategy",
-      "news"
-    ]
-  },
-  {
-    "title": "350W 打 600W，Intel 用 D270 把 FP64 重新摆上桌面",
-    "date": "2026-11-17",
-    "slug": "intel-d270-fp64-crescent-island-sc26",
-    "url": "/blog/intel-d270-fp64-crescent-island-sc26",
-    "description": "SC26 上 Intel 给出 Crescent Island D270 首批 FP64 基准：金融负载最高 5.9 倍于 RTX PRO 6000，功耗只有一半。对手选择和预量产身份，决定了这组数字能说明什么。",
-    "tags": [
-      "intel",
-      "GPU",
-      "benchmarks",
-      "ai-infrastructure",
-      "news"
     ]
   }
 ]

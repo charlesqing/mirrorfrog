@@ -85,8 +85,7 @@ keywords: [Ascend 950DT, HiZQ 2.0, Da Vinci v5, FP8, MXFP4, Huawei Cloud, Decode
 
 ### DeepSeek Priority Deployment
 - **DeepSeek V4** already equipped with Ascend 950 computing platform (including 950DT)
-- Expected **June 2026** release of V4.1 version (950PR optimized)
-- Expected **August 2026** release of V4.2 version (950DT optimized), further unlocking model capabilities
+- **V4.1 Flash** is serving production traffic on Ascend 950DT (per DeepSeek's December 1, 2026 open-source announcement); the earlier plan mentioning a June 2026 V4.1 and August 2026 V4.2 release is outdated
 - Goal: Surpass top US closed-source AI models in dimensions like AI programming
 
 ### CANN Next CUDA Compatibility Layer
@@ -125,6 +124,16 @@ Actual delivery timeline:
 The actual current scale is a **first batch of 16 chips** in small-volume real-load validation. Tianyima's No.1 token factory has a first-phase plan of 2000P (targeted within the year) and a No.2 factory is signed — plan figures and installed capacity should not be conflated. Official accounts put Shantou's daily token calls at 100 million in April rising to 100 billion, with registered overseas demand of about 3 trillion tokens per day — registered demand is not paid usage.
 
 This is the first time 950DT serves real cross-border inference workloads: the specs (FP8 1P / FP4 2P, 144GB, 4 TB/s, Prefill/Decode separation) must now prove themselves under paying-customer SLAs — the test is the software stack, operator library and cross-border compliance, not benchmarks.
+
+## December 1, 2026 update: DeepInfer open-sources production Ascend code, with live numbers
+
+On December 1, DeepSeek open-sourced DeepInfer's full production-grade inference code for Ascend under Apache 2.0 (`github.com/deepseek-ai/DeepInfer`), supporting both NVIDIA SM100 GPUs and Ascend 950 NPUs on aarch64 hosts. Optimizations cover fused attention, Mega Gate, FP8 einsum outputs and native DeepSelect, plus UDMA-accelerated expert-parallel load balancing (EPLB), huge-page KV Cache allocation, DSpark speculative decoding, asynchronous scheduling and structured outputs.
+
+Live data on the 950DT-PC16 UBL128 configuration (December 1, 16:00–18:00, V4.1 Flash): 98.44K average input tokens, 97.20% cache hit rate, 277/459 ms P50/P90 time-to-first-token, 137.9 output tokens/s per stream, 1.24:1 P:D card ratio. At off-peak pricing and an 80% prefill load, revenue works out to 117.9 yuan (~$17.6) per accelerator-hour, against $47.5 for NVIDIA SM100. Institutions calculating from the public figures put 950DT per-card revenue at about 37% of the comparison card, with single-stream output speed at about 94% under low concurrency.
+
+The open-source scope covers offline inference only: distributed KV cache, Prefill/Decode disaggregation orchestration and cross-replica load balancing are not included (KV cache management and load balancing remain partly closed due to internal infrastructure coupling). A complete online service still requires teams to build out storage, networking, scheduling and operations themselves.
+
+> Sourcing note: live figures come from DeepSeek's own announcement and GitHub documentation, vendor-reported with no third-party retest. Revenue per card is a configuration- and time-specific figure, not a margin or cross-generation price-performance conclusion. The 97.2% cache hit rate is a key precondition.
 
 ## Pricing and TCO
 

@@ -178,6 +178,25 @@ Q4 指引 1300 亿美元上下浮动 3%，明确不含任何中国数据中心�
 
 > 口径说明：放量推迟与砍单均为供应链传闻，公司未确认；S9GN2 良率数据来自 SemiAnalysis 分析的转述，低良率材料实际良率未公开。规格表不变。
 
+## 2026-12-01 补充：AWS EC2 P7 正式可用，Rubin 首次有公开云价
+
+AWS 与英伟达 12 月 1 日宣布 EC2 P7-VeraRubin UltraServer（72 卡）和 P7-Rubin（8 卡实例）正式可用，前者在美东（北弗吉尼亚）、后者在美西（俄勒冈），均通过 ML Capacity Blocks 与 AWS AI Factories 提供。
+
+| 形态 | P7-Rubin（8 卡） | P7-VeraRubin UltraServer（72 卡） |
+|------|------------------|-----------------------------------|
+| FP4 算力（不含稀疏） | 270 PFLOPS | 2,520 PFLOPS |
+| HBM4 显存 | 2,016 GB（252 GB/卡） | 20.7 TB（4 卡切片 288 GB/卡） |
+| GPU 内存带宽 | 130 TB/s | 1,400 TB/s |
+| EFA v5 网络 | 6.4 Tbps | 最高 115.2 Tbps |
+| 容量块价格 | 206.67 美元/小时 | 2,082.96 美元/小时 |
+| 折算每卡小时 | 25.83 美元 | 28.93 美元 |
+
+AWS 口径：UltraServer 算力是 P6e-GB300 的 2.3 倍、带宽 2.4 倍；8 卡实例相对 P6-B300 是算力 2.6 倍、带宽 2 倍。英伟达另称推理性能最高 2.5 倍、预训练最高 1.9 倍。Datadog 被列为首批客户。AWS 计划 2027–2028 年再部署 200 万块 Blackwell Ultra / Rubin / Rubin Ultra GPU，属未来容量规划，不在本次可用范围。注意两形态的单卡显存口径不同（252 GB vs 288 GB），装卡测算按实际形态算。
+
+同日 GTC 华盛顿站另宣布：与 SpaceX 共研 Kyber Galaxy 轨道计算系统（72 Rubin GPU + 36 Vera CPU，体积约地面版三分之一、太阳能供电，计划 2027 年入轨）；与 Cerebras 多年合作，把一次推理拆成 GB300 NVL72 处理上下文、CS-3 生成输出、Dynamo 调度，2027 年延伸到 Rubin 机柜；富士康在休斯敦生产 DSX POD 集装箱 AI 工厂（每箱 7 个液冷 Rubin 机柜，预计 2027 年初推出）。
+
+> 口径说明：规格与价格来自 AWS EC2 P7 产品页与 Capacity Blocks 价目表（2026-12-05 查阅），性能倍数为厂商口径；容量块价格下次更新在 2027 年 1 月，非长期承诺。规格表不变。
+
 ## 数据来源
 
 - [NVIDIA Vera Rubin NVL72 官方规格页](https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/) — 单 GPU：NVFP4 推理 50 PFLOPS（稀疏）、训练 35 PFLOPS（密集）、FP8 17.5 PFLOPS（密集）、FP16 4 PFLOPS、FP32 130 TFLOPS、288GB HBM4 | 19.2 TB/s、NVLink 6 3 TB/s

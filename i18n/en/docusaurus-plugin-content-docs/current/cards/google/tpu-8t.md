@@ -124,3 +124,11 @@ The same announcement introduced 8i Max, recorded on the [TPU 8i page](/docs/car
 
 > Sourcing note: Google official blog (2026-11-09). Vendor statements, no independent measurements or standalone specifications.
 
+
+## December 1, 2026 update: third-party distribution, Vahdat on external sales
+
+At the Reuters NEXT conference in New York on December 1, Google SVP and Chief Technologist for AI & Infrastructure Amin Vahdat pushed back on the idea that selling TPUs externally starves its own models: the company follows a long-term plan and its top priority remains staying at the AI frontier. Somebody might be ahead for a week or a month, he said, without changing priorities. Google is distributing TPUs through partners including Oracle and Crux AI, with more third parties expected; Vahdat said Google will not be the only distributor of the technology.
+
+Other figures from the same interview: TPU 8t and 8i deliver up to 2.7x training performance and 80% better inference price-performance respectively versus the previous generation (vendor blog claims). Alphabet capex could exceed $200B in 2026, mostly servers and data centers, with decisions already being made for 2028 and 2029. Vahdat identified lead times as the bottleneck, since chips, buildings and power are planned years ahead, and noted commitments of more than $75M covering some data-center obligations if tenants default.
+
+> Sourcing note: all figures are vendor statements from the Reuters NEXT interview and Google blog, with no third-party benchmarks. The spec table is unchanged.

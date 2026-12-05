@@ -128,6 +128,18 @@ AWS disclosed rack-level figures beyond the per-chip specification: a Trainium3 
 
 Commercialization: Trainium plus Graviton passed a 25 billion USD annualized revenue run-rate, with the CEO suggesting the chip business could approach 50 billion USD standalone; Trainium2 is essentially sold out and Trainium3 nearly fully allocated at launch; Anthropic committed up to 5 GW and OpenAI about 2 GW from 2027, while Uber has trained ride-hailing models on Trainium3. AWS is also in talks to sell Trainium chips directly outside its cloud instances, and announced a multi-generation collaboration with Qualcomm on September 8 focused initially on inference, with potential commitments up to 60 billion USD over ten years — a ceiling, not guaranteed revenue. Trainium4 will use NVIDIA NVLink Fusion. SemiAnalysis reported in October 30.47% MFU on Qwen3-32B training with TorchTitan, 89 of 96 FlexAttention tests passing, and native PyTorch eager mode support in TorchNeuron. Company claims and guidance are not third-party benchmarks.
 
+## December 2, 2026 update: Trainium may move beyond AWS
+
+On the Q3 earnings call, Amazon CEO Andy Jassy said Trainium demand keeps growing and customers want to use the chip outside AWS; the company plans to pursue that arrangement by late 2027. Its in-house chip business grew triple digits year over year in Q3, with revenue commitments for Trainium and Graviton each up more than 20x, and Amazon says customers using its own silicon saved over $2 billion in the third quarter alone.
+
+The product itself is unchanged, but the business-model shift matters: an in-house accelerator moves from being an internal infrastructure optimization to a potentially standalone product. Google is pursuing a similar path with third-party TPU distribution through Oracle and Crux AI (see [TPU 8t](/docs/cards/google/tpu-8t)).
+
+For buyers, Trainium could become one of the few hyperscaler ASICs available outside a cloud instance form factor if this lands in late 2027. Timing, sales model and software-stack openness are undisclosed, so treat it as planning guidance.
+
+In China, a related demand shift is underway: Reuters reported on December 2 that Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets away from NVIDIA toward domestic chips, with Alibaba explicitly increasing investment in T-Head. Externalizing cloud silicon and rerouting Chinese budgets point the same way — compute supply is being redistributed based on who can actually deliver.
+
+> Sourcing note: external Trainium sales are an earnings-call statement; product form, schedule and pricing are undisclosed. Revenue-commitment multiples and customer savings are company figures, not third-party audited. The spec table is unchanged.
+
 ## Related Products
 
 - [AWS Trainium 2](/docs/cards/aws/trainium-2) - Previous generation chip
