@@ -6043,7 +6043,7 @@
     "title": "海光 深算四号 DCU (Hygon DCU 4)",
     "vendor": "others",
     "slug": "/docs/cards/others/hygon-dcu-4",
-    "description": "海光信息深算四号 DCU：GPGPU 架构协处理器，预计 2026 年下半年推出，性能较上一代提升约 2 倍，支持 FP4，搭配第二代 Scale up 交换芯片 HySwitch 2.0，单芯片支持 192 卡互联。算力、显存、带宽与功耗均未公布。",
+    "description": "海光信息深算四号 DCU（DCU-4G）：2026 年 12 月 15 日正式发布并进入客户送样阶段，多芯粒架构、288GB 显存、7.2TB/s 带宽，四芯粒版 FP8 3.15 / FP4 6.3 PFLOPS，原生 FP16/FP8 并新增 MXFP4/NVFP4，搭配 HySwitch 2.0 交换芯片（单卡互联 3.2TB/s、两层组网 1.8 万卡）。",
     "keywords": [
       "海光 深算四号",
       "Hygon DCU",
@@ -6058,23 +6058,23 @@
     ],
     "tdpW": null,
     "fp16Tflops": null,
-    "fp4Tflops": null,
+    "fp4Tflops": 6300,
     "specs": {
       "architecture": "GPGPU（深算系列，类 CUDA 生态）",
       "process": "未公布",
       "memory": {
-        "capacity": "未公布",
-        "type": "未公布",
-        "bandwidth": "未公布"
+        "capacity": "288 GB（四芯粒旗舰版）",
+        "type": "HBM",
+        "bandwidth": "7.2 TB/s"
       },
       "compute": {
-        "fp8": "未公布",
-        "fp4": "支持",
+        "fp8": "3.15 PFLOPS（四芯粒版）",
+        "fp4": "6.3 PFLOPS（四芯粒版，新增 MXFP4 / NVFP4）",
         "fp16": "未公布",
         "int8": "未公布"
       },
       "tdp": "未公布",
-      "release": "预计 2026 年下半年推出"
+      "release": "2026-12-15 正式发布（客户送样阶段）"
     }
   },
   {

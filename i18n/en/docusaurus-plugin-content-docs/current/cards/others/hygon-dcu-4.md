@@ -2,7 +2,7 @@
 id: hygon-dcu-4
 title: "Hygon DCU 4 (ShenSuan No. 4): Specs, HySwitch 2.0, 192-Card Interconnect"
 sidebar_label: "Hygon DCU 4"
-description: "Hygon Information's ShenSuan No. 4 DCU: a GPGPU coprocessor expected in H2 2026 with roughly 2x the performance of the prior generation, FP4 support, and the second-generation HySwitch 2.0 Scale up switch chip enabling 192-card interconnect per chip. Compute, memory, bandwidth, and TDP are all undisclosed."
+description: "Hygon DCU 4 (DCU-4G): formally launched on December 15, 2026 and now in customer sampling. Multi-die design, 288GB memory, 7.2TB/s bandwidth, up to 3.15 PFLOPS FP8 and 6.3 PFLOPS FP4 on the four-die part, native FP16/FP8 plus MXFP4 and NVFP4, paired with the HySwitch 2.0 switch chip (3.2TB/s per-card interconnect, 18,000-card two-tier networking)."
 keywords: [Hygon DCU 4, ShenSuan No. 4, Hygon Information, GPGPU, HySwitch 2.0, 192-card interconnect, FP4, DTK, CUDA-compatible, Chinese AI chip]
 ---
 
@@ -26,22 +26,22 @@ Hygon's recent financials underline the shipment base for the new product. In **
 |------|------|
 | **Architecture** | GPGPU (ShenSuan series, CUDA-compatible ecosystem) |
 | **Process** | Not disclosed |
-| **Memory** | Not disclosed |
-| **Memory Type** | Not disclosed |
-| **Memory Bandwidth** | Not disclosed |
-| **FP8** | Not disclosed |
-| **FP4** | Supported |
+| **Memory** | 288 GB (four-die flagship) |
+| **Memory Type** | HBM |
+| **Memory Bandwidth** | 7.2 TB/s |
+| **FP8** | 3.15 PFLOPS (four-die version) |
+| **FP4** | 6.3 PFLOPS (four-die version, adds MXFP4 / NVFP4) |
 | **FP16** | Not disclosed |
 | **INT8** | Not disclosed |
 | **TDP** | Not disclosed |
 | **Interconnect** | HySwitch 2.0 (192-card interconnect per chip) |
-| **Release / Production** | Expected to launch in H2 2026 |
+| **Release / Production** | Formally launched 2026-12-15 (customer sampling) |
 
-> 📌 **On undisclosed fields**: process node, memory capacity, memory type, memory bandwidth, FP8 / FP16 / INT8 compute, and TDP — eight fields in total — have not been disclosed by Hygon and are all marked "Not disclosed" with no speculation.
+> 📌 **Source change**: the figures above come from Hygon's voluntary disclosure on December 14, 2026 and the HAIC 2026 launch materials on December 15. Four-die compute figures are from Hygon's presentation. The earlier "not disclosed" wording is obsolete.
 >
-> 📌 **The one quantifiable metric**: the official wording is "**roughly 2x the performance of the prior generation**", with no absolute compute figure, baseline part, or test methodology given. The preceding generation is the **ShenSuan No. 3 (DCU K100 AI version, 2024, 192 TFLOPS FP16 / 392 TOPS INT8 / 64GB HBM2e)**.
+> 📌 **Still undisclosed**: process node, absolute FP16 / INT8 throughput and TDP. FP16 and FP8 are supported natively, but only the low-precision tiers have a published four-die peak.
 >
-> 📌 **On FP4**: Hygon has made no standalone statement on FP4 support for ShenSuan No. 4; the capability comes from market interpretation of the new part's positioning and the industry-wide FP4 trend. Under a strict evidentiary standard, treat it as **unconfirmed by the vendor**.
+> 📌 **Configuration differences**: 288GB and 7.2TB/s apply to the four-die flagship. Single-die, dual-die and a planned domestic LPDDR variant (2027) have different configurations. The prior generation is the ShenSuan No. 3 (DCU K100 AI, 2024, 192 TFLOPS FP16 / 392 TOPS INT8 / 64GB HBM2e).
 
 ## Key Features
 
@@ -109,9 +109,20 @@ Hygon's recent financials underline the shipment base for the new product. In **
 - [Hygon DCU Z100L](/docs/cards/others/hygon-dcu-z100l) — the trimmed ShenSuan No. 1
 - [Full comparison table](/docs/comparison)
 
+
+## December 15, 2026 update: from sampling to supernodes
+
+Hygon filed a voluntary disclosure on the evening of December 14 and formally launched the DCU 4 (ShenSuan No. 4) plus the HySwitch 2.0 interconnect switch chip at HAIC 2026 in Beijing on December 15. The chip has completed internal functional testing and performance characterization and is now with selected customers and ecosystem partners as engineering samples for software and hardware validation. It has not yet generated revenue at scale.
+
+The DCU 4 uses a high-performance multi-die design combining one, two or four compute dies to get past the limits of a single die. Compared with its predecessor it drops the double-precision unit, devoting that area to low-precision compute while keeping the software stack compatible. The four-die part carries 288GB of memory at 7.2TB/s, supports FP16 and FP8 natively, and adds MXFP4 and NVFP4. The package uses a diamond heat spreader and diamond-composite heat sink. It ships as a standard accelerator card and as air- and liquid-cooled compute modules.
+
+HySwitch 2.0 is a larger super-chiplet: 3.2TB/s interconnect bandwidth per card, 38.4Tbps switching capacity, and two-tier networking for up to 18,000 cards. Sugon announced the ScaleX supernode line on the same day, spanning 8 to 192 cards, and showed a 100K-card training-and-inference cluster design: 1,056 96-card supernodes, 100,000 DCU 4 chips and 570PB of hybrid flash, with a 90-to-150-day build target. That cluster is a design target, not a delivered system.
+
+Memory comes in two lines: HBM for frontier training and high-bandwidth inference, plus a domestic LPDDR variant planned for 2027 aimed at video generation, long-context and capacity-sensitive inference. Li Jun said at the event that China could face severe compute shortages over the next three to five years and that 2027 would be a golden period — a vendor view, not a specification.
 ## Data Sources
 
 - [Ijiwei (Aijiwei): Hygon Information — new generation processor R&D progressing on schedule (2026-09-29)](https://www.laoyaoba.com/n/1114115) — official investor platform statements: ShenSuan No. 4 expected H2 2026, roughly 2x prior-generation performance, paired with the second-generation Scale up switch HySwitch2.0, 192-card interconnect per chip, tens of thousands of cards on two network tiers
 - [Ijiwei (Aijiwei): Hygon Information — ShenSuan No. 4 R&D progressing smoothly (2026-09-29)](https://www.laoyaoba.com/n/1114119) — official confirmation of R&D progress; H1 2026 revenue of RMB 9.099 B and net profit of RMB 1.798 B; 400+ adapted large models; 20+ industries and 300+ scenarios
 - [Shenzhen Chamber of Commerce for Electronics: Hygon breaks RMB 9 billion in H1 revenue with net profit up nearly 50%](https://www.seccw.cn/Document/detail/id/48860.html) — H1 2026 report data: R&D of RMB 2.652 B at 29.15% of revenue, 3,007 R&D staff at 80.83% of headcount, 2,009 intellectual property items, 6,000+ partners in the Guanghe Organization
 - [Qilu.com Finance: From Xinchuang substitute to market mainstay — a 2026 landscape of domestic GPU vendors](https://caijing.iqilu.com/cjzx/2026/0901/5940740.shtml) — ShenSuan No. 3 released and in market in 2025, ShenSuan No. 4 expected H2 2026, and roughly 80,000 DCU shipped in 2025, up about 150% year over year
+

@@ -187,6 +187,14 @@ None of these convert into single-card throughput. No concurrency, model, sequen
 
 > Sourcing note: vendor announcement relayed by Chinese media, solution-level metrics without third-party measurement or single-card equivalents. The spec table is unchanged. Evaluate this kind of system on full-stack throughput and cost per Token at a stated concurrency and sequence length; the [TCO calculator](/docs/tco-calculator) framing fits better than single-card peaks.
 
+## December 6, 2026 update: 20,000 cards delivered and lit up
+
+Moore Threads announced on the evening of December 6 that its MTT S5000 full-function GPU had been delivered at the 20,000-card level within a single compute cluster for the first time. End customers confirmed that the cluster was fully racked and lit; it will be used mainly for large-model training and can also support inference. The company called it its largest batch delivery at the single-cluster level to date, while noting that lighting up is a milestone rather than a revenue event and that future orders remain uncertain.
+
+A December 8 investor-relations record added customer detail: several 10K-card clusters and compute products have been delivered to internet companies, AI startups, carriers, compute centers and research institutes. At the end of September 2026 the company held 3.36B yuan in inventory and 2.60B yuan in prepayments, 5.96B yuan combined. JD Cloud said in September that it plans a 100K-card cluster based on Moore Threads GPUs. The company also said a full-function GPU on the "Huagang" architecture is due within the year, with several next-generation products including "Lushan" planned for its late-December developer conference.
+
+> Sourcing note: 20,000 cards are delivered and lit; the 100K-card figure is a JD Cloud build plan. These describe different stages.
+
 ## References
 
 - [Moore Threads Official Website](https://www.mthreads.com)

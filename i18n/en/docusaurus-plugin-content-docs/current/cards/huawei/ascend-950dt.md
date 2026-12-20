@@ -135,6 +135,16 @@ The open-source scope covers offline inference only: distributed KV cache, Prefi
 
 > Sourcing note: live figures come from DeepSeek's own announcement and GitHub documentation, vendor-reported with no third-party retest. Revenue per card is a configuration- and time-specific figure, not a margin or cross-generation price-performance conclusion. The 97.2% cache hit rate is a key precondition.
 
+## December 2026 update: million-unit shipments and joint model training
+
+**Shipment scale**: Huawei rotating chairman Xu Zhijun said at the December 11 Global Core Supply Partner Conference that Ascend shipments surpassed one million units in 2026, above the company's early-year expectation, with tenfold growth possible over the next five years. Huawei did not break out the figure by product or state its counting method; industry usage generally treats it as chip units. The product line keeps to a roughly one-generation-per-year cadence with doubled compute. The 950 supernode is commercially available globally at up to 1,024 cards; more than 1,000 910C supernodes have been deployed.
+
+**Chip-model co-development**: DeepSeek said in its December 14 V4.1-Flash-1214 update that the main model was jointly trained on NVIDIA GPUs and Ascend 950DT, after open-sourcing production-grade inference code for Ascend on December 1 and disclosing that 950DT carries large-scale production traffic. A December 3 MiniMax technical report said M4 (2.74 trillion parameters) compresses per-token history cache to roughly a quarter of the previous generation and moves most of it to SSD, reaching 1,589 tokens/s decode per 950DT chip — reported as close to DeepSeek V4-Pro on GB300. These throughput figures are vendor-reported with no third-party reproduction.
+
+**Price reference**: Caixin reported a market quote of 60–80 million yuan for a 96-card Ascend 950DT supernode. Per-card paper specs still trail B200/B300, but measured inference performance has passed the H200 series.
+
+> Sourcing note: the million-unit figure is not broken out by model; 1,589 tokens/s comes from a vendor report; the 60–80M yuan range is a channel quote, not a list price.
+
 ## Pricing and TCO
 
 Reported 950DT quotes have exceeded 250,000 yuan with 20-50% increases tied to HBM supply. Use the [TCO calculator](/docs/tco-calculator) with actual power draw, utilization and electricity rates, and compare against B300 Ultra and MI355X in the [full comparison table](/docs/comparison).

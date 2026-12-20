@@ -1,5 +1,53 @@
 [
   {
+    "title": "年末这波国产算力上新，比的是系统不是单卡",
+    "date": "2026-12-20",
+    "slug": "domestic-supernode-year-end-launch",
+    "url": "/blog/domestic-supernode-year-end-launch",
+    "description": "12 月 15 日海光深算四号正式发布并送样，288GB 显存、7.2TB/s，四芯粒版 FP8 3.15 / FP4 6.3 PFLOPS；同日中科曙光发布 ScaleX 超节点与十万卡方案。加上摩尔线程 2 万卡交付、昇腾年出货破百万、",
+    "tags": [
+      "domestic-chips",
+      "ascend",
+      "hygon",
+      "MTT-S5000",
+      "supernode",
+      "training",
+      "news"
+    ]
+  },
+  {
+    "title": "英伟达开始分租金了：每卡小时前 5 美元归它",
+    "date": "2026-12-20",
+    "slug": "nvidia-gpu-revenue-share-rental-model",
+    "url": "/blog/nvidia-gpu-revenue-share-rental-model",
+    "description": "12 月 17 日多家媒体报道，英伟达向海外云服务商提出新的分成方案：每块 GPU 每小时租金前约 5 美元归英伟达、接着约 3 美元归云商、超过 8 美元部分再分。黄仁勋在国会证词中确认保留设备全生命周期所有权。从卖卡到持有资产，采购方要",
+    "tags": [
+      "nvidia",
+      "rubin",
+      "cloud-pricing",
+      "ai-infrastructure",
+      "GPU",
+      "strategy",
+      "news"
+    ]
+  },
+  {
+    "title": "SpaceX 左手租 513 亿英伟达，右手找博通造芯",
+    "date": "2026-12-20",
+    "slug": "spacex-dual-track-nvidia-broadcom",
+    "url": "/blog/spacex-dual-track-nvidia-broadcom",
+    "description": "12 月 4 日 SpaceX 提交的 8-K 显示，已签下最高约 513 亿美元的 Vera Rubin 设备租赁协议，首付约 77 亿、加权平均利率约 8.28%。12 月 16 日路透又称其与博通合作自研芯片、最早 2028 年中投产",
+    "tags": [
+      "spacex",
+      "nvidia",
+      "broadcom",
+      "rubin",
+      "custom-chip",
+      "ai-infrastructure",
+      "news"
+    ]
+  },
+  {
     "title": "Rubin 的云账单出来了：28.93 美元一卡小时",
     "date": "2026-12-05",
     "slug": "aws-ec2-p7-rubin-rental-price-december",
@@ -27,51 +75,6 @@
       "alibaba",
       "huawei",
       "ai-infrastructure"
-    ]
-  },
-  {
-    "title": "DeepSeek 把昇腾推理的成本账摊开了：118 元一卡小时，和没开源的那三块",
-    "date": "2026-12-05",
-    "slug": "deepseek-ascend-inference-cost-account-december",
-    "url": "/blog/deepseek-ascend-inference-cost-account-december",
-    "description": "12 月 1 日 DeepSeek 开源 DeepInfer 昇腾生产级推理代码，并放出 V4.1 Flash 线上数据：P50 首字 277ms、单流 138 tokens/s、每卡每小时 118 元。这个数字怎么算、对照谁、缺了哪三块，",
-    "tags": [
-      "deepseek",
-      "ascend",
-      "ascend-950",
-      "inference",
-      "domestic-chips",
-      "ai-infrastructure"
-    ]
-  },
-  {
-    "title": "两张超节点集采单，和 950DT 的第一次真实商用",
-    "date": "2026-11-25",
-    "slug": "carrier-supernode-tenders-950dt-shantou",
-    "url": "/blog/carrier-supernode-tenders-950dt-shantou",
-    "description": "中国移动两批超节点集采累计 7.26 万卡、中国电信 N 系列限价 257.88 亿元；同期全国首个昇腾 950DT 词元出海集群在汕头点亮。运营商在按卡买和按台买之间选了不同的风控逻辑，950DT 的首批规模则是 16 张卡。",
-    "tags": [
-      "news",
-      "ascend",
-      "huawei",
-      "domestic-chips",
-      "ai-infrastructure",
-      "procurement",
-      "domestic-compute"
-    ]
-  },
-  {
-    "title": "黄仁勋 11 天去而复返：买算力的人该看什么",
-    "date": "2026-11-25",
-    "slug": "huang-return-11-days-buyers-watchlist",
-    "url": "/blog/huang-return-11-days-buyers-watchlist",
-    "description": "11 月 12 日辞职、11 月 23 日全票复职，英伟达股价单日 +31.48%。复职解决了路线图连续性问题，但独立调查、SEC 会计问询、12 月 3 日国会听证都还在。采购方真正要盯的是三件事：融资口径、出口管制、Rubin 交付。",
-    "tags": [
-      "nvidia",
-      "news",
-      "strategy",
-      "ai-infrastructure",
-      "ai-compute"
     ]
   }
 ]

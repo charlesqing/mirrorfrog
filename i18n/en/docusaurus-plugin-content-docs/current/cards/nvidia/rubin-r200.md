@@ -179,6 +179,16 @@ At GTC Washington the same day, NVIDIA also announced Kyber Galaxy with SpaceX (
 
 > Sourcing note: specs and prices from AWS EC2 P7 product page and Capacity Blocks price list (checked December 5, 2026); performance multiples are vendor claims. Capacity Block prices are next updated in January 2027 and are not long-term commitments. The spec table is unchanged.
 
+## December 17, 2026 update: revenue-share proposal and SpaceX lease
+
+Two business-model developments. Neither changes the spec table.
+
+**Revenue-share proposal**: on December 17 multiple outlets reported that NVIDIA has proposed a scheme to overseas cloud providers under which it retains ownership of data-center servers for their full useful life, while the provider rents out compute and splits the per-GPU-hour fee in tiers — roughly the first \$5 to NVIDIA, the next \$3 to the provider, and anything above \$8 split separately. It applies to Vera Rubin (VR200) chips shipped outside the US; extension to some US projects is under consideration. In written testimony to a closed-door congressional hearing on December 10, Jensen Huang confirmed the ownership arrangement, saying "cloud providers cannot resell systems they do not own," with site checks and technical verification to address chip-diversion concerns. Terms are still under negotiation. Bernstein modeled a 1 GW deployment: about \$24.07B contribution profit under direct sale versus \$52.12B discounted free cash flow over a five-year lease (10% annual rent decline, 10% WACC).
+
+**SpaceX lease**: an 8-K filed December 4 shows a master equipment lease signed December 1 under which an Apollo-affiliated lessor buys Vera Rubin pods and related equipment and leases them to SpaceX, capped at about \$51.3B, delivered in tranches over roughly five years. Each tranche carries a 15% down payment (about \$7.7B in total) and quarterly payments equal to 1/19 of financed cost plus interest at a weighted-average rate of about 8.28%; deliveries are expected to start in H1 2027. Reuters also reported a Broadcom chip partnership that Elon Musk subsequently denied — treat it as unverified.
+
+> Sourcing note: the revenue share comes from sources familiar with the proposal, the ownership arrangement from congressional testimony, and the \$51.3B lease from a regulatory filing. These carry different evidentiary weight.
+
 ## References
 
 - [NVIDIA Official News](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Kicks-Off-the-Next-Generation-of-AI-With-Rubin--Six-New-Chips-One-Incredible-AI-Supercomputer/default.aspx)
