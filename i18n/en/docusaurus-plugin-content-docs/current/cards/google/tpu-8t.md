@@ -132,3 +132,13 @@ At the Reuters NEXT conference in New York on December 1, Google SVP and Chief T
 Other figures from the same interview: TPU 8t and 8i deliver up to 2.7x training performance and 80% better inference price-performance respectively versus the previous generation (vendor blog claims). Alphabet capex could exceed $200B in 2026, mostly servers and data centers, with decisions already being made for 2028 and 2029. Vahdat identified lead times as the bottleneck, since chips, buildings and power are planned years ahead, and noted commitments of more than $75M covering some data-center obligations if tenants default.
 
 > Sourcing note: all figures are vendor statements from the Reuters NEXT interview and Google blog, with no third-party benchmarks. The spec table is unchanged.
+
+## December 28, 2026 update: 2027 ASIC shipment share forecast and packaging bottleneck
+
+A December 28 Mizuho Securities report forecasts custom ASICs will pass general-purpose GPUs in AI accelerator unit shipments for the first time in 2027, rising from about 41% in 2026 to 54% and then 55% in 2028 (Mizuho's own model is more aggressive at 60%). ASIC shipments are projected to grow 2.6x over 2026–2028, led by Google TPU, AWS Trainium 3/4, Meta MTIA, Microsoft Maia and OpenAI Jalapeño.
+
+Two boundaries matter: ASIC units passing GPU units does not mean ASIC server count passes GPU server count (ASIC racks pack far more chips, 1,000–9,000 per rack versus 144–576 for GPU racks), nor does it mean ASIC revenue surpasses GPU revenue. GPUs retain an advantage in training and prefill, while dedicated chips are more competitive in memory-bandwidth-bound decode.
+
+On supply, Mizuho estimates that even if TSMC doubles CoWoS monthly capacity to 260,000 wafers, advanced packaging tightness could persist through 2028. Panel-level CoPoS could start as early as H2 2028, while Intel EMIB-T still faces yield validation. Mizuho expects Google TPU to remain the leading custom AI chip line, with training-oriented v8t deployment following in H1 2027.
+
+> Sourcing note: 54% / 60% are analyst forecasts of chip unit share, not realized share or revenue share; CoWoS capacity and CoPoS timing are also research estimates.

@@ -176,6 +176,18 @@ OpenAI gave a closing systems disclosure of the Jalapeño at Hot Chips 2026 (tal
 | **Founded** | 2015-12 |
 | **Jalapeño Launch** | 2026-06-24 |
 
+## December 28, 2026 update: Mizuho on A0/B0 versions and deployment scale
+
+A December 28 Mizuho Securities report added version-level detail behind the 700W specification previously disclosed at Hot Chips:
+
+- **A0**: 550W TDP, already in volume shipment, supporting higher-density rack deployment.
+- **B0**: planned for 2027 deployment, with 216 GiB HBM4, 15.4TB/s bandwidth, 13.4 PFLOPS MXFP4 and a 700W TDP — roughly 25% better performance per watt than A0.
+- **Deployment**: 300MW initially in Texas, expanding to 1.3GW in 2027; the broader OpenAI–Broadcom collaboration is put at 10GW, with OpenAI's long-term compute capacity potentially exceeding 30GW.
+
+Mizuho also forecasts Broadcom AI revenue at \$125B in FY2027 (about +115% year over year) and \$230B in FY2028 (about +84%), with OpenAI likely to become Broadcom's second-largest customer in 2027.
+
+> Sourcing note: A0/B0 figures and deployment targets come from Mizuho's conference call and report, not an OpenAI or Broadcom product datasheet. The 10GW figure is a collaboration framework, not delivered capacity.
+
 ## References
 
 - [OpenAI official announcement](https://openai.com/blog) (technical white paper to be published)

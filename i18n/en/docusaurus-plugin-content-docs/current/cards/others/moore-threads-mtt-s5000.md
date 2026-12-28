@@ -195,6 +195,19 @@ A December 8 investor-relations record added customer detail: several 10K-card c
 
 > Sourcing note: 20,000 cards are delivered and lit; the 100K-card figure is a JD Cloud build plan. These describe different stages.
 
+## December 28, 2026 update: MDC 2026 product preview and 10K-cluster training figures
+
+In an evening filing on December 28, Moore Threads said it will unveil several new products at MUSA Developer Conference 2026 (December 29–30, Beijing), while stating explicitly that "as of the date of this announcement, the new products are in customer technical discussion and order-demand communication and have not generated sales revenue":
+
+- **MTT S6000**: the next flagship GPU after S5000 for cloud training and inference, anchoring a stack from accelerator card and server to supernode and cluster. Its 100K-card cluster design uses supernodes as the scaling unit and is described as technically capable of training trillion-parameter-class models.
+- **MTT T1000**: a data-center inference GPU for LLMs, CV and video generation, able to form larger-parameter supernodes for token-factory workloads.
+- **MTT S180 / MTT X500**: a full-function graphics card for personal compute and a professional card for CAD/CAE/BIM and edge inference.
+- **"Lushan" desktop GPU**: based on the "Huagang" architecture with the UNITE rendering architecture and a next-generation hardware ray-tracing engine; the published roadmap claims 16x geometry, 50x ray tracing and 64x AI compute improvements, with memory capacity to be detailed at the conference.
+
+The filing also disclosed S5000 cluster measurements: on the KUAE 10K-cluster, dense-model training MFU reached 60%, MoE training MFU 40%, effective training time 90% and linear scaling efficiency 95%. The company said it trained a 236-billion-parameter scientific foundation model ("021") for a national laboratory from scratch, with trillion-parameter training underway.
+
+> Sourcing note: no specs, pricing or order values have been published for the new products, and the company says they have not generated sales revenue. MFU and scaling figures are vendor-reported without third-party reproduction.
+
 ## References
 
 - [Moore Threads Official Website](https://www.mthreads.com)

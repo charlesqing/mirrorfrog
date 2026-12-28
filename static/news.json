@@ -1,5 +1,53 @@
 [
   {
+    "title": "出口管制写进法律：2027 年 1 月之后，买卡和租卡都变了",
+    "date": "2026-12-28",
+    "slug": "export-controls-act-2027-supply-chain",
+    "url": "/blog/export-controls-act-2027-supply-chain",
+    "description": "《2026 年出口管制现代化法案》12 月 27 日由特朗普放行自动生效。总处理性能 21000 或带宽 6500GB/s 以上的芯片对华禁售至少 18 个月，位置核验、远程算力监管与盟友设备对齐一并入法。行政裁量变成法律硬约束，采购方的合",
+    "tags": [
+      "nvidia",
+      "rubin",
+      "blackwell",
+      "ai-infrastructure",
+      "domestic-substitution",
+      "strategy",
+      "news"
+    ]
+  },
+  {
+    "title": "HBM4E 提前量产，2027 年的卡点换了位置",
+    "date": "2026-12-28",
+    "slug": "hbm4e-early-mass-production-2027-supply-bottleneck",
+    "url": "/blog/hbm4e-early-mass-production-2027-supply-bottleneck",
+    "description": "SK 海力士 12 月 27 日提前量产全球首款 8 层 32GB HBM4E，供应英伟达 Rubin Ultra；美光称 2027 年 HBM 产能已售罄；台积电 CoWoS 月产能翻倍到 26 万片仍被预计紧到 2028 年。瑞穗预测 ",
+    "tags": [
+      "hbm4",
+      "nvidia",
+      "rubin",
+      "broadcom",
+      "ASIC",
+      "ai-infrastructure",
+      "strategy",
+      "news"
+    ]
+  },
+  {
+    "title": "黄仁勋亲口确认「只租不卖」，英伟达还多了个新身份",
+    "date": "2026-12-28",
+    "slug": "huang-no-priors-rental-confirmed-frontier-model",
+    "url": "/blog/huang-no-priors-rental-confirmed-frontier-model",
+    "description": "12 月 22 日黄仁勋复职后首场深度访谈，把此前仅见于知情人士报道的「存疑交易只租不卖」说成公司公开方向：保留所有权、追踪到报废、设直属董事会的首席合规官并首次聘用情报界人士。他还宣布英伟达要做前沿模型公司，围绕五个领域推进开源底座。",
+    "tags": [
+      "nvidia",
+      "rubin",
+      "strategy",
+      "ai-infrastructure",
+      "GPU",
+      "news"
+    ]
+  },
+  {
     "title": "年末这波国产算力上新，比的是系统不是单卡",
     "date": "2026-12-20",
     "slug": "domestic-supernode-year-end-launch",
@@ -29,52 +77,6 @@
       "GPU",
       "strategy",
       "news"
-    ]
-  },
-  {
-    "title": "SpaceX 左手租 513 亿英伟达，右手找博通造芯",
-    "date": "2026-12-20",
-    "slug": "spacex-dual-track-nvidia-broadcom",
-    "url": "/blog/spacex-dual-track-nvidia-broadcom",
-    "description": "12 月 4 日 SpaceX 提交的 8-K 显示，已签下最高约 513 亿美元的 Vera Rubin 设备租赁协议，首付约 77 亿、加权平均利率约 8.28%。12 月 16 日路透又称其与博通合作自研芯片、最早 2028 年中投产",
-    "tags": [
-      "spacex",
-      "nvidia",
-      "broadcom",
-      "rubin",
-      "custom-chip",
-      "ai-infrastructure",
-      "news"
-    ]
-  },
-  {
-    "title": "Rubin 的云账单出来了：28.93 美元一卡小时",
-    "date": "2026-12-05",
-    "slug": "aws-ec2-p7-rubin-rental-price-december",
-    "url": "/blog/aws-ec2-p7-rubin-rental-price-december",
-    "description": "12 月 1 日 AWS 的 EC2 P7-VeraRubin UltraServer 与 P7-Rubin 实例正式可用。72 卡 2520 PFLOPS FP4、20.7TB HBM4、按容量块 2082.96 美元/小时。这是 Rub",
-    "tags": [
-      "nvidia",
-      "rubin",
-      "cloud-pricing",
-      "ai-infrastructure",
-      "GPU",
-      "news"
-    ]
-  },
-  {
-    "title": "300 亿预算转向国产芯片：2027 年的采购单先被政策改写了",
-    "date": "2026-12-05",
-    "slug": "bat-2027-domestic-chip-budget-shift",
-    "url": "/blog/bat-2027-domestic-chip-budget-shift",
-    "description": "路透 12 月 2 日报道，腾讯考虑把原定 2027 年至少 300 亿元英伟达预算的最多一半转向国内供应商，阿里增加平头哥投入，字节加码自研并续买华为、寒武纪。三家的采购单还没定稿，但方向已经由远程访问新规改写。",
-    "tags": [
-      "news",
-      "domestic-chips",
-      "domestic-substitution",
-      "alibaba",
-      "huawei",
-      "ai-infrastructure"
     ]
   }
 ]

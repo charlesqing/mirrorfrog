@@ -189,6 +189,16 @@ Two business-model developments. Neither changes the spec table.
 
 > Sourcing note: the revenue share comes from sources familiar with the proposal, the ownership arrangement from congressional testimony, and the \$51.3B lease from a regulatory filing. These carry different evidentiary weight.
 
+## December 28, 2026 update: rental confirmed, new export law, HBM4E ahead of schedule
+
+**Business model confirmed**: in a 39-minute No Priors interview on December 22, Jensen Huang confirmed directly that trusted partners will still buy chips outright, while transactions with questionable end use will shift to rental-only with NVIDIA retaining ownership and tracking the hardware through retirement — in some cases for decades. A November 30 filing said its Fleet Intelligence identity-and-location verification tool covers more than 100,000 data-center GPUs. NVIDIA also created a Chief Compliance Officer reporting to the board and hired veteran intelligence-community personnel as employees. The 5/3/8-per-GPU-hour revenue-share tiers reported on December 17 still have no official price sheet.
+
+**Export controls become law**: Trump allowed the Export Controls Modernization Act of 2026 to become law without his signature on December 27, taking effect in early January 2027. Chips above 21,000 total processing performance or 6,500 GB/s memory bandwidth are barred from sale to China for at least 18 months (covering the Blackwell tier), and Commerce must issue location-verification rules within a year and remote-compute rules within 60 days. Retaining ownership under a rental model aligns directly with those verification requirements.
+
+**Memory and demand**: SK Hynix began mass production of the world's first eight-layer 32GB HBM4E on December 27 (over 16 Gbps per pin, >20% better power efficiency than HBM4) for NVIDIA's next-generation Rubin Ultra; Samsung's 12-layer HBM4E has passed NVIDIA qualification. Separately, the New York Times reported on December 23, citing people familiar with the matter, that SpaceX plans to buy about \$250B of Vera Rubin equipment in 2027, roughly 36% of NVIDIA's expected sales; neither company has confirmed it. The executed 8-K lease is capped at \$51.3B.
+
+> Sourcing note: the rental policy and Fleet Intelligence coverage are company statements; the \$250B purchase is an unconfirmed media report. HBM4E supply for Rubin Ultra comes from the memory maker and press reports, not an NVIDIA Rubin Ultra spec sheet.
+
 ## References
 
 - [NVIDIA Official News](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Kicks-Off-the-Next-Generation-of-AI-With-Rubin--Six-New-Chips-One-Incredible-AI-Supercomputer/default.aspx)

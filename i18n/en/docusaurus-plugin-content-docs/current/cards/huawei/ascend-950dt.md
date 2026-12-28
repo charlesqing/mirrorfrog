@@ -145,6 +145,16 @@ The open-source scope covers offline inference only: distributed KV cache, Prefi
 
 > Sourcing note: the million-unit figure is not broken out by model; 1,589 tokens/s comes from a vendor report; the 60–80M yuan range is a channel quote, not a list price.
 
+## December 28, 2026 update: year-end chip-model co-development and share figures
+
+Domestic chip-model coupling tightened further at year end. Kimi K3.2 Flash completed adaptation to Ascend 950DT and Alibaba Pingtouge Zhenwu M890, priced at 8 yuan per million output tokens and 0.04 yuan for cache hits — about 88% below the 68 yuan of its own K3.1 Pro. MiniMax's 2.74-trillion-parameter M4 also completed inference deployment on Ascend 950DT and Zhenwu M890 supernodes. Meituan's trillion-parameter LongCat-2.0 ran pre-training, post-training and inference end to end on a 50,000-card domestic cluster, while China Telecom's 285-billion-parameter Xing4.1-Preview was pre-trained on 8,192 Ascend 910C chips with MindSpore, gaining 15%–30% end-to-end throughput after network-structure and parallelism tuning.
+
+Zhipu said it has put domestic chips into its main inference pool at the 100K-card scale and landed a 1 GW all-domestic data center, alongside acquiring heterogeneous-compute software team Zhongke Jiahe. Software paths are diverging: Hygon prioritizes ecosystem compatibility (an executive cited migrating 1,000+ operators from a major internet customer within a month with existing code retained), while Ascend builds a native stack on open-source CANN.
+
+On share, IDC reported 2.008 million AI accelerators shipped into Chinese data centers in H1 2026, with domestic vendors at roughly one million units or 63.9% (versus 41% for all of 2025). Morgan Stanley projected China's AI chip self-sufficiency at 35% in 2025, 45% in 2026 and 68% in 2027. The constraint remains supply: TrendForce estimates a million-unit-class HBM gap for domestic AI chips, with domestic HBM output starting in 2027 and scaling only after 2028.
+
+> Sourcing note: 63.9% is an IDC H1 2026 shipment share and 68% is a Morgan Stanley forecast — different metrics. Kimi pricing is a vendor quote; the HBM gap is a TrendForce estimate.
+
 ## Pricing and TCO
 
 Reported 950DT quotes have exceeded 250,000 yuan with 20-50% increases tied to HBM supply. Use the [TCO calculator](/docs/tco-calculator) with actual power draw, utilization and electricity rates, and compare against B300 Ultra and MI355X in the [full comparison table](/docs/comparison).
